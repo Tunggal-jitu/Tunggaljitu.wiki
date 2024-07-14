@@ -1,6 +1,6 @@
 𝐊𝐄𝐍𝐀𝐏𝐀 𝐇𝐀𝐑𝐔𝐒 𝐓𝐔𝐍𝐆𝐆𝐀𝐋𝐉𝐈𝐓𝐔 ?? 
 𝐊𝐀𝐑𝐄𝐍𝐀 𝐇𝐀𝐍𝐘𝐀 𝐃𝐈 𝐒𝐈𝐍𝐈 𝐃𝐈𝐁𝐄𝐑𝐈 𝐔𝐍𝐓𝐔𝐍𝐆 !!!
-𝐋𝐈𝐍𝐊 𝐃𝐀𝐅𝐓𝐀𝐑 :  [https://tunggal-jitu.rf.gd/](https://tunggal-jitu.rf.gd/?fbclid=IwZXh0bgNhZW0CMTAAAR3oitl1YNZLOdTv8hNStFoLrn8J82qvEoHm_tzLuNG0lgzQMi3Xt53tcdA_aem_RYI8uobnqtk73EUcE_7IqQ)
+𝐋𝐈𝐍𝐊 𝐃𝐀𝐅𝐓𝐀𝐑 :  [https://tunggalhoki.rf.gd/](https://tunggalhoki.rf.gd/?fbclid=IwZXh0bgNhZW0CMTAAAR3oitl1YNZLOdTv8hNStFoLrn8J82qvEoHm_tzLuNG0lgzQMi3Xt53tcdA_aem_RYI8uobnqtk73EUcE_7IqQ)
 𝗞𝗘𝗨𝗡𝗧𝗨𝗡𝗚𝗔𝗡 𝗕𝗘𝗥𝗠𝗔𝗜𝗡 𝗗𝗜 𝗧𝗨𝗡𝗚𝗚𝗔𝗟𝗝𝗜𝗧𝗨
 - 𝗕𝗢𝗡𝗨𝗦 𝗡𝗘𝗪 𝗠𝗘𝗠𝗕𝗘𝗥
 - 𝗕𝗢𝗡𝗨𝗦 𝗛𝗔𝗥𝗜𝗔𝗡
